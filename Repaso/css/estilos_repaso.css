@@ -1,0 +1,208 @@
+/* =========================================================
+   Hoja de estilos global para Repaso PHP (Unidad 2)
+   Aplica a: punto1.php – punto5.php y pruebas.php
+   ========================================================= */
+
+/* --- Reset y tipografía base --- */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f7f7f7;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* --- Encabezado y navegación --- */
+header {
+    background-color: #333;
+    padding: 15px 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.navegacion ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.navegacion ul li {
+    margin: 0 15px;
+}
+
+.navegacion ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s, text-decoration 0.3s;
+}
+
+.navegacion ul li a:hover {
+    color: #ffd700;
+    text-decoration: underline;
+}
+
+/* --- Contenedor principal --- */
+main.contenido {
+    max-width: 1000px;
+    margin: 40px auto;
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+/* --- Titulares --- */
+h1, h2, h3, h4 {
+    color: #2b2b2b;
+    text-align: left;
+    border-left: 5px solid #333;
+    padding-left: 10px;
+    margin-top: 30px;
+}
+
+h1 { font-size: 1.8em; margin-top: 0; }
+h2 { font-size: 1.5em; }
+h3 { font-size: 1.2em; }
+h4 { font-size: 1em; }
+
+/* --- Textos y párrafos --- */
+p, ul {
+    text-align: justify;
+    margin-bottom: 15px;
+}
+
+ul {
+    margin-left: 25px;
+}
+
+/* --- Código y ejemplos --- */
+pre, code {
+    font-family: Consolas, "Courier New", monospace;
+    background-color: #f0f0f0;
+    color: #111;
+}
+
+pre {
+    padding: 15px;
+    border-radius: 8px;
+    overflow-x: auto;
+    margin: 15px 0;
+    border: 1px solid #ccc;
+}
+
+code {
+    background-color: #ececec;
+    padding: 2px 4px;
+    border-radius: 4px;
+}
+
+/* --- Áreas de resultado --- */
+div.resultado,
+.salida {
+    background-color: #fafafa;
+    border-left: 5px solid #0078d7;
+    padding: 15px 20px;
+    margin-top: 10px;
+    border-radius: 6px;
+    font-family: Consolas, monospace;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+}
+
+/* --- Botones --- */
+.boton {
+    background-color: #0078d7;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.boton:hover {
+    background-color: #005fa3;
+}
+
+/* --- Destacado --- */
+mark {
+    background-color: #ffe66d;
+    padding: 2px 5px;
+    border-radius: 3px;
+}
+
+/* --- Footer --- */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 40px;
+    font-size: 0.9em;
+}
+
+/* --- Estilos específicos para pruebas.php --- */
+details {
+    margin: 14px 0;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 8px 12px;
+    background: #fff;
+}
+
+summary {
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.expected {
+    font-size: 0.95em;
+    margin-top: 8px;
+    color: #222;
+}
+
+.result-flag {
+    margin-top: 8px;
+    font-weight: 700;
+}
+
+.ejecucion-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+@media (min-width: 900px) {
+    .ejecucion-layout {
+        flex-direction: row;
+    }
+
+    .ejecucion-layout textarea,
+    .ejecucion-layout .salida {
+        width: 48%;
+    }
+}
+
+/* --- Zona libre --- */
+textarea {
+    width: 100%;
+    font-family: Consolas, monospace;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 10px;
+    background: #f8f8f8;
+    resize: vertical;
+}
+
+/* --- Divisiones entre secciones --- */
+hr {
+    border: none;
+    border-top: 1px solid #eaeaea;
+    margin: 25px 0;
+}
